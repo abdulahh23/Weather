@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</svg>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <div id="bar">
+                <input type="text" placeholder="lahore">
+                <button><i class="bi bi-search"></i></button>
+            </div>
+            <div id="img">
+                <img src="" alt="icon">
+                <p id="description">Clear Sky</p>
+            </div>
+            <div id="info">
+                <p id="temp">26°C</p>
+                <p id="city">Lahore</p>
+            </div>
+            <div id="other_info">
+                <div class="content">
+                    <div class="Cicon"><i class="bi bi-moisture"></i></div>
+                    <div id="Hinfo">
+                        <p id="humidity">48%</p>
+                        <p class="sameColor">Humidity</p>
+                    </div>
+                </div>
+                <div class="content">
+                    <div class="Cicon"><i class="bi bi-wind"></i></div>
+                    <div id="Winfo">
+                        <p id="windSpeed">10.78 km/h</p>
+                        <p class="sameColor">Wind Speed</p>
+                    </div>
+                </div>                
+            </div>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+</html>
