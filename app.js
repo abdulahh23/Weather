@@ -46,7 +46,7 @@ let get_img = () => {
 let get_temp = () => {
     let temp = data.main.temp;
     temp = temp.toFixed(0);
-    return temp;
+    return `${temp}°C`;
 }
 
 let get_city = () => {
@@ -70,4 +70,5 @@ let get_description = () => {
 button.addEventListener('click', () => {
     user_choice = document.querySelector("input").value;
     getData();
+
 })
